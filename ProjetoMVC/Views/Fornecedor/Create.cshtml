@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Cadastrar Cliente";
+}
+@model ProjetoMVC.Models.Cliente
+
+<div class="text-center">
+    <h1>Cadastro de Cliente</h1>
+    <form asp-action="Create" method="post">
+        <label>ID</label>
+        <input asp-for="Id" />
+        <label>NOME</label>
+        <input asp-for="Nome" />
+        <label>EMAIL</label>
+        <input asp-for="Email" />
+        <label>TELEFONE</label>
+        <input asp-for="Telefone" />
+        <button type="submit">Salvar</button>
+    </form>
+</div>
